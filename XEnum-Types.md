@@ -498,6 +498,7 @@ kMT_LAST = 47
 ### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_ScrollingTextDesc/ Colour_Front
 ### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_MenuButtonDesc/ ColourFRONT_Normal, ColourFRONT_Highlight, ColourFRONT_Disabled
 ### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_TitleControlDesc/ FrontColour
+### /xomSCHM/XContainer/WXFE_Columns/WXFE_StringColumns/ ColourFRONT_Normal, ColourFRONT_Highlight, ColourFRONT_Disabled
 ```
 kGC_Invalid = 0
 kGC_Blank = 1
@@ -541,6 +542,7 @@ kGC_LAST_Dont_Use = 34
 ### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_ScrollingTextDesc/ Colour_Back
 ### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_MenuButtonDesc/ ColourBACK_Normal, ColourBACK_Highlight, ColourBACK_Disabled
 ### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_TitleControlDesc/ BackColour
+### /xomSCHM/XContainer/WXFE_Columns/WXFE_StringColumns/ ColourBACK_Normal, ColourBACK_Highlight, ColourBACK_Disabled
 ```
 kBC_Invalid = 0
 kBC_Blank = 1
@@ -554,6 +556,7 @@ kBC_LAST_Dont_Use = 7
 ### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_BriefingDesc/ Briefing_TextAnim, Continue_TextAnim
 ### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_TextBoxDesc/ TextAnim
 ### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_TitleControlDesc/ TextAnim
+### /xomSCHM/XContainer/WXFE_Columns/WXFE_StringColumns/ TextAnim
 ```
 kTA_None = 0
 kTA_LargeWobble = 1
@@ -570,6 +573,7 @@ kPO_Bottom = 2
 kPO_LAST_DontUse = 3
 ```
 ### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_TextBoxDesc, WXFE_HowToPlayTextBoxDesc/ Justification
+### /xomSCHM/XContainer/WXFE_Columns/WXFE_StringColumns/ Justification
 ```
 kEdgeJustifyTopLeft = 0
 kEdgeJustifyTopCentre = 1
@@ -583,6 +587,7 @@ kEdgeJustifyBottomRight = 8
 ```
 ### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/ Anim_Activated, Anim_Highlighted
 ### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/ Anim_Incoming, Anim_Outgoing
+### /xomSCHM/XContainer/WXFE_ListBoxRows/ Anim_Highlight, Anim_Clicked
 ```
 kANIM_None = 0
 kANIM_Click = 1
@@ -660,4 +665,101 @@ kAUDIO_WormPot_Spin_Stop = 38
 kAUDIO_Page_Turn = 39
 kAUDIO_Typewriter_Delete = 40
 kAUDIO_LAST = 41
+```
+### /xomSCHM/XContainer/WXFE_Columns/WXFE_PowerColumns/ Style
+```
+kPCS_Normal = 0
+kPCS_Grow = 1
+kPCS_NormalZeroDisable = 2
+kPCS_GrowZeroDisable = 3
+kPCS_LAST = 4
+```
+### /xomSCHM/XContainer/WXFE_Columns/WXFE_GapColumns/ GapType
+```
+kGAP_Normal = 0
+kGAP_Dots = 1
+kGAP_Line = 2
+kGAP_LAST = 3
+```
+### /xomSCHM/XContainer/WXFE_WormAttachments/ Type
+```
+kAttachmentHat = 0
+kAttachmentGloves = 1
+kAttachmentGlasses = 2
+kAttachmentMustache = 3
+kAttachmentPartialHat = 4
+```
+### /xomSCHM/XContainer/WXFE_LevelDetails/ Level_Type
+```
+kLT_Multiplayer = 0
+kLT_MultiplayerDestruction = 1
+kLT_MultiplayerDefend = 2
+kLT_MultiplayerSurvivor = 3
+kLT_Story = 4
+kLT_Random = 5
+kLT_Tutorial = 6
+kLT_Challenge_Endurance = 7
+kLT_Challenge_Quickest = 8
+kLT_Deathmatch = 9
+kLT_ChallengeRESERVED = 10
+kLT_MultiplayerFort = 11
+kLT_Network = 12
+kLT_NetworkDemo = 13
+kLT_ChallengeW3D = 14
+kLT_StoryW3D = 15
+kLT_Outtake = 16
+kLT_ERROR = 17
+kLT_Last = 18
+```
+### /xomSCHM/XContainer/WXFE_LevelDetails/ Theme_Type
+```
+kTT_Ababian = 0
+kTT_Wildwest = 1
+kTT_Camelot = 2
+kTT_Prehistoric = 3
+kTT_Building = 4
+kTT_PreSelectedTheme = 5
+kTT_Arctic = 6
+kTT_England = 7
+kTT_Horror = 8
+kTT_Lunar = 9
+kTT_Pirate = 10
+kTT_War = 11
+kTT_Last_Do_Not_Select = 12
+```
+### /xomSCHM/XContainer/WXFE_LevelDetails/ Preview_Type
+```
+kPT_ImagePreview = 0
+kPT_GeneratePreview = 1
+kPT_Last_Do_Not_Select = 2
+```
+### /xomSCHM/XContainer/WXFE_LevelDetails/ LevelSection
+```
+kLS_Undefined = 0
+kLS_RandomTheme = 1
+kLS_MayhemPreBuilt = 2
+kLS_Worms3DPreBuilt = 3
+kLS_Saved = 4
+```
+### /xomSCHM/XContainer/WXFE_UnlockableItem/ Type
+```
+kURT_Unknown = 0
+kURT_SoundBank = 1
+kURT_Map = 2
+kURT_Hat = 3
+kURT_Spectacles = 4
+kURT_Hands = 5
+kURT_FacialHair = 6
+kURT_Weapon = 7
+kURT_WeaponScheme = 8
+kURT_CharacterSet = 9
+kURT_CharacterSetItem = 10
+kURT_Loyalty = 11
+kURT_NumTypes = 12
+```
+### /xomSCHM/XContainer/WXFE_UnlockableItem/ State
+```
+kUS_Hidden = 0
+kUS_Purchasable = 1
+kUS_Unlocked = 2
 ```
