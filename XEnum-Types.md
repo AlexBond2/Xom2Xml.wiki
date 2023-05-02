@@ -25,3 +25,18 @@ kExportAttributeInt = 2
 kExportAttributeFloat = 3
 kExportAttribureBool = 4
 ```
+### /xomSCHM/XContainer/XCore/XMatrix/XTransform/ RotateOrder
+```
+kRotateOrderXYZ = 0
+kRotateOrderYZX = 1
+kRotateOrderZXY = 2
+kRotateOrderXZY = 3
+kRotateOrderYXZ = 4
+kRotateOrderZYX = 5
+```
+### /xomSCHM/XContainer/XAttribute/XMaterial/ DiffuseSource, AmbientSource, SpecularSource, EmissiveSource
+```
+kMaterialColorSourceMaterial = 0
+kMaterialColorSourceColor1 = 1
+kMaterialColorSourceColor2 = 2
+```
