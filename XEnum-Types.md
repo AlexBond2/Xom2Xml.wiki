@@ -440,6 +440,8 @@ kLast = 7
 ### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_BriefingDesc/ Border_Type
 ### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_TextBoxDesc, WXFE_HowToPlayTextBoxDesc/ Border_Normal, Border_Disabled, Border_Highlight, Border_Active
 ### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_MenuButtonDesc, WXFE_FlagObjectDesc, WXFE_ListControlDesc, WXFE_LandscapeBoxDesc, WXFE_GalleryThumbDesc/ Border_Normal, Border_Disabled, Border_Highlight
+### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_ImageViewDesc, WXFE_GalleryImageDesc, WXFE_ScrollingTextDesc/ Border
+### /xomSCHM/XContainer/WXFE_ListBoxRows/ Border_Normal, Border_Highlight, Border_Disabled
 ```
 kMT_NoBorder = 0
 kMT_FrameBorder = 1
@@ -493,7 +495,9 @@ kMT_LAST = 47
 ### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_BriefingDesc/ Briefing_Colour_Front, Continue_Colour_Front
 ### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_TextBoxDesc/ Colour_Front, Colour_Front_Edit, Colour_Front_Highlight, Colour_Front_Disabled
 ### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_HowToPlayTextBoxDesc/ Colour_Front
+### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_ScrollingTextDesc/ Colour_Front
 ### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_MenuButtonDesc/ ColourFRONT_Normal, ColourFRONT_Highlight, ColourFRONT_Disabled
+### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_TitleControlDesc/ FrontColour
 ```
 kGC_Invalid = 0
 kGC_Blank = 1
@@ -534,7 +538,9 @@ kGC_LAST_Dont_Use = 34
 ### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_BriefingDesc/ Briefing_Colour_Back, Continue_Colour_Back
 ### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_TextBoxDesc/ Colour_Back_Highlight, Colour_Back_Disabled, Colour_Back_Edit, Colour_Back
 ### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_HowToPlayTextBoxDesc/ Colour_Back
+### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_ScrollingTextDesc/ Colour_Back
 ### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_MenuButtonDesc/ ColourBACK_Normal, ColourBACK_Highlight, ColourBACK_Disabled
+### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_TitleControlDesc/ BackColour
 ```
 kBC_Invalid = 0
 kBC_Blank = 1
@@ -547,6 +553,7 @@ kBC_LAST_Dont_Use = 7
 ```
 ### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_BriefingDesc/ Briefing_TextAnim, Continue_TextAnim
 ### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_TextBoxDesc/ TextAnim
+### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_TitleControlDesc/ TextAnim
 ```
 kTA_None = 0
 kTA_LargeWobble = 1
@@ -574,4 +581,83 @@ kEdgeJustifyBottomLeft = 6
 kEdgeJustifyBottomCentre = 7
 kEdgeJustifyBottomRight = 8
 ```
-### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/ Anim_Activated
+### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/ Anim_Activated, Anim_Highlighted
+### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/ Anim_Incoming, Anim_Outgoing
+```
+kANIM_None = 0
+kANIM_Click = 1
+kANIM_Click_Error = 2
+kANIM_Highlight = 3
+kANIM_In_BigBounce = 4
+kANIM_In_Flipy = 5
+kANIM_In_Next = 6
+kANIM_In_Prev = 7
+kANIM_In_ScaleHitXY = 8
+kANIM_In_ScaleY = 9
+kANIM_In_SlideX = 10
+kANIM_In_Speech = 11
+kANIM_In_SpringX = 12
+kANIM_In_SpringXY = 13
+kANIM_In_TitleUnderline = 14
+kANIM_In_ToolTip = 15
+kANIM_Out_Next = 16
+kANIM_Out_Prev = 17
+kANIM_Out_ScaleX = 18
+kANIM_Out_ScaleXY = 19
+kANIM_Out_ScaleY = 20
+kANIM_Out_Speech = 21
+kANIM_Out_TitleUnderline = 22
+kANIM_Out_ToolTip = 23
+kANIM_Reset = 24
+kANIM_Title_Scroll = 25
+kANIM_Wide_Highlight = 26
+kANIM_In_Chat = 27
+kANIM_Out_Chat = 28
+kANIM_LAST = 29
+```
+### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/ Audio_Activated, Audio_Highlighted
+### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/ Audio_Incoming, Audio_Outgoing
+```
+kAUDIO_None = 0
+kAUDIO_Cancel = 1
+kAUDIO_Click = 2
+kAUDIO_Click2 = 3
+kAUDIO_Click3 = 4
+kAUDIO_Error = 5
+kAUDIO_Grenade = 6
+kAUDIO_Highlight = 7
+kAUDIO_In_BigBounce = 8
+kAUDIO_In_Book = 9
+kAUDIO_In_Controller = 10
+kAUDIO_In_CrateDice = 11
+kAUDIO_In_Custom = 12
+kAUDIO_In_Net = 13
+kAUDIO_In_Next = 14
+kAUDIO_In_Prev = 15
+kAUDIO_In_ScaleHitXY = 16
+kAUDIO_In_ScaleY = 17
+kAUDIO_In_SlideX = 18
+kAUDIO_In_SoundVid = 19
+kAUDIO_In_Speech = 20
+kAUDIO_In_SpringX = 21
+kAUDIO_In_WeaponFactory = 22
+kAUDIO_In_WormPot = 23
+kAUDIO_Out_Book = 24
+kAUDIO_Out_Next = 25
+kAUDIO_Out_Prev = 26
+kAUDIO_Out_Scale = 27
+kAUDIO_Out_ScaleXY = 28
+kAUDIO_Out_ScaleY = 29
+kAUDIO_Typewriter = 30
+kAUDIO_WormPot_Button = 31
+kAUDIO_WormPot_HandlePull = 32
+kAUDIO_WormPot_Intro = 33
+kAUDIO_WormPot_Nudge = 34
+kAUDIO_WormPot_Outro = 35
+kAUDIO_WormPot_Spin_Loop = 36
+kAUDIO_WormPot_Spin_Start = 37
+kAUDIO_WormPot_Spin_Stop = 38
+kAUDIO_Page_Turn = 39
+kAUDIO_Typewriter_Delete = 40
+kAUDIO_LAST = 41
+```
