@@ -155,6 +155,7 @@ kWPS_DrownFloat = 8
 kWPS_Undefined = 9
 ```
 ### /xomSCHM/XContainer/WormDataContainer/ WeaponIndex
+### /xomSCHM/XContainer/TeamDataContainer/ WormpotSuperWeapon
 ```
 kWeaponOneBeforeFirst = 0
 kWeaponBazooka = 1
@@ -225,4 +226,116 @@ kMysteryOneAfterLast = 65
 kInventorySize = 66
 kWeaponUndefined = 67
 kWeaponTerminal = 68
+```
+### /xomSCHM/XContainer/TeamDataContainer/ DefaultCameraDistance
+```
+kCloseup = 0
+kLongshot = 1
+```
+### /xomSCHM/XContainer/ParticleEmitterContainer/ EmitterType
+```
+kNormal = 0
+kSnow = 1
+kRain = 2
+kTrail = 3
+```
+### /xomSCHM/XContainer/ParticleEmitterContainer/ ParticleCollisionWormType
+```
+kWC_Standard = 0
+kWC_Expire = 1
+kWC_Lightside = 2
+kWC_Darkside = 3
+```
+### /xomSCHM/XContainer/ParticleEmitterContainer/ ParticleLandCollideType
+```
+kLC_None = 0
+kLC_Bounce = 1
+kLC_Expire = 2
+kLC_StopMoving = 3
+kLC_StopMovingAndAttach = 4
+```
+### /xomSCHM/XContainer/ParticleEmitterContainer/ ParticleRenderScene
+```
+kPS_Default = 0
+kPS_Scene1 = 1
+kPS_Scene2 = 2
+kPS_Scene3 = 3
+kPS_Scene4 = 4
+kPS_Scene5 = 5
+```
+### /xomSCHM/XContainer/LensFlareElementContainer/ Type
+```
+kLens_SunGlow = 0
+kLens_Circle = 1
+kLens_FadedRing = 2
+kLens_Ring = 3
+kLens_FadedHex = 4
+kLens_Hex = 5
+kLens_RainbowRing = 6
+kLens_NumElementTypes = 7
+```
+### /xomSCHM/XContainer/InputDetailsContainer/ Type
+```
+kIM_Keyboard = 0
+kIM_MouseButton = 1
+kIM_JoystickButton = 2
+kIM_JoystickAxis = 3
+kIM_MouseSensitivity = 4
+kIM_InvertX = 5
+kIM_InvertY = 6
+kIM_BackFlip = 7
+kIM_Vibration = 8
+kIM_Other = 9
+kIM_Undefined = 10
+kIM_InvertYFP = 11
+kIM_JoystickPov = 12
+kIM_PreSetJoypadConfig = 13
+kIM_UndefinedButAllowed = 14
+kIM_LAST = 15
+```
+### /xomSCHM/XContainer/FMVSubTiles/ FMV
+```
+kFMVSTF_None = 0
+kFMVSTF_MeetTheProfessor = 1
+kFMVSTF_Camelot = 2
+kFMVSTF_WildWest = 3
+kFMVSTF_Arabian = 4
+kFMVSTF_Jurassic = 5
+```
+### /xomSCHM/XContainer/BaseWeaponContainer/PayloadWeaponPropertiesContainer/ DetonateMultiEffect
+```
+kDT_Random = 0
+kDT_Normal = 1
+kDT_Fire = 2
+kDT_Clusters = 3
+kDT_BigPush = 4
+```
+### /xomSCHM/XContainer/BaseWeaponContainer/PayloadWeaponPropertiesContainer/ WormCollideResponse
+```
+kWC_Default = 0
+kWC_StealInventory = 1
+kWC_FloatAway = 2
+```
+### /xomSCHM/XContainer/BaseWeaponContainer/MeleeWeaponPropertiesContainer/ MeleeType
+```
+kNoMeleeType = 0
+kMeleeBaseballBat = 1
+kMeleeFirepunch = 2
+kMeleeProd = 3
+kMeleeTailNail = 4
+```
+### /xomSCHM/XContainer/BaseWeaponContainer/ WeaponType
+```
+kNoType = 0
+kUtility = 1
+kProjectile = 2
+kTargetted = 3
+kThrown = 4
+kMelee = 5
+kEnvironment = 6
+kHitscan = 7
+kAnimal = 8
+kControlled = 9
+kStrike = 10
+kMovement = 11
 ```
