@@ -1,4 +1,4 @@
-# Extended information on XEnum Types
+# Extended information on XEnum Types for WUM
 
 ### /xomSCHM/XContainer/XAnimClipLibrary/AnimClips/AnimChannel/ PostInfinity, PreInfinity
 ```
@@ -107,4 +107,122 @@ kImageFormat_P2P8 = 23
 kImageFormat_P2P4 = 24
 kImageFormat_Linear = 25
 kImageFormat_Count = 26
+```
+### /xomSCHM/XContainer/XPalette/ Format
+```
+kPaletteFormat_R8G8B8X8 = 0
+kPaletteFormat_R8G8B8A8 = 1
+kPaletteFormat_R5G5B5 = 2
+kPaletteFormat_R5G6B5 = 3
+kPaletteFormat_NgcRGB5A3 = 4
+kPaletteFormat_Count = 5
+```
+### /xomSCHM/XContainer/XTextureStage/XTextureMap/XOglTextureMap/ Blend
+```
+kOglBlendReplace = 0
+kOglBlendModulate = 1
+kOglBlendDecal = 2
+kOglBlendBlend = 3
+kOglBlendAdd = 4
+```
+### /xomSCHM/XContainer/XTextureStage/ AddressModeS, AddressModeT
+```
+kAddressModeInvalid = 0
+kAddressModeRepeat = 1
+kAddressModeMirror = 2
+kAddressModeClamp = 3
+kAddressModeBorder = 4
+```
+### /xomSCHM/XContainer/XTextureStage/ MagFilter, MinFilter, MipFilter
+```
+kFilterModeNone = 0
+kFilterModeNearest = 1
+kFilterModeLinear = 2
+kFilterModeAnisotropic = 3
+kFilterMode_Count = 4
+```
+### /xomSCHM/XContainer/WormDataContainer/ PhysicsState
+```
+kWPS_Ambulatory = 0
+kWPS_DetectJump = 1
+kWPS_Ballistic = 2
+kWPS_Sliding = 3
+kWPS_Vaulting = 4
+kWPS_Override = 5
+kWPS_Passive = 6
+kWPS_DeathThroes = 7
+kWPS_DrownFloat = 8
+kWPS_Undefined = 9
+```
+### /xomSCHM/XContainer/WormDataContainer/ WeaponIndex
+```
+kWeaponOneBeforeFirst = 0
+kWeaponBazooka = 1
+kWeaponGrenade = 2
+kWeaponClusterGrenade = 3
+kWeaponAirstrike = 4
+kWeaponDynamite = 5
+kWeaponHolyHandGrenade = 6
+kWeaponBananaBomb = 7
+kWeaponLandmine = 8
+kWeaponShotgun = 9
+kWeaponBaseballBat = 10
+kWeaponProd = 11
+kWeaponFirePunch = 12
+kWeaponHomingMissile = 13
+kWeaponFlood = 14
+kWeaponSheep = 15
+kWeaponGasCanister = 16
+kWeaponOldWoman = 17
+kWeaponConcreteDonkey = 18
+kWeaponSuperSheep = 19
+kWeaponStarburst = 20
+kWeaponFactoryWeapon = 21
+kWeaponAlienAbduction = 22
+kWeaponFatkins = 23
+kWeaponScouser = 24
+kWeaponNoMoreNails = 25
+kWeaponPoisonArrow = 26
+kWeaponSentryGun = 27
+kWeaponSniperRifle = 28
+kWeaponSuperAirstrike = 29
+kWeaponClusterBomb = 30
+kWeaponBananette = 31
+kWeaponOneAfterLast = 32
+kUtilityOneBeforeFirst = 33
+kUtilityGirder = 34
+kUtilityNinjaRope = 35
+kUtilityParachute = 36
+kUtilityJetpack = 37
+kUtilitySkipGo = 38
+kUtilitySurrender = 39
+kUtilityChangeWorm = 40
+kUtilityRedbull = 41
+kUtilityBubbleTrouble = 42
+kUtilityBinoculars = 43
+kUtilityDoubleDamage = 44
+kUtilityCrateShower = 45
+kUtilityCrateSpy = 46
+kUtilityArmour = 47
+kUtilityOneAfterLast = 48
+kMysteryOneBeforeFirst = 49
+kMysteryMineLayer = 50
+kMysteryMineTriplet = 51
+kMysteryBarrelTriplet = 52
+kMysteryFlood = 53
+kMysteryDisarm = 54
+kMysteryTeleport = 55
+kMysteryQuickWalk = 56
+kMysteryLowGravity = 57
+kMysteryDoubleTurnTime = 58
+kMysteryHealth = 59
+kMysteryDamage = 60
+kMysterySuperHealth = 61
+kMysterySpecialWeapon = 62
+kMysteryBadPoison = 63
+kMysteryGoodPoison = 64
+kMysteryOneAfterLast = 65
+kInventorySize = 66
+kWeaponUndefined = 67
+kWeaponTerminal = 68
 ```
