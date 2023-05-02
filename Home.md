@@ -1,3 +1,3 @@
 Additional information on data structure in XML
 
-[XEnum-Types](XEnum types)
+### [XEnum Types](XEnum-Types)
