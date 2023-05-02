@@ -78,3 +78,33 @@ kBlendFactorOneMinusDestAlpha = 9
 kBlendFactorSrcAlphaSaturate = 10
 kBlendFactorMinusOne = 11
 ```
+### /xomSCHM/XContainer/XImage/ Format
+```
+kImageFormat_R8G8B8 = 0
+kImageFormat_A8R8G8B8 = 1
+kImageFormat_X8R8G8B8 = 2
+kImageFormat_X1R5G5B5 = 3
+kImageFormat_A1R5G5B5 = 4
+kImageFormat_R5G6B5 = 5
+kImageFormat_A8 = 6
+kImageFormat_P8 = 7
+kImageFormat_P4 = 8
+kImageFormat_DXT1 = 9
+kImageFormat_DXT3 = 10
+kImageFormat_NgcRGBA8 = 11
+kImageFormat_NgcRGB5A3 = 12
+kImageFormat_NgcR5G6B5 = 13
+kImageFormat_NgcIA8 = 14
+kImageFormat_NgcIA4 = 15
+kImageFormat_NgcI8 = 16
+kImageFormat_NgcI4 = 17
+kImageFormat_NgcCI12A4 = 18
+kImageFormat_NgcCI8 = 19
+kImageFormat_NgcCI4 = 20
+kImageFormat_NgcCMPR = 21
+kImageFormat_NgcIndirect = 22
+kImageFormat_P2P8 = 23
+kImageFormat_P2P4 = 24
+kImageFormat_Linear = 25
+kImageFormat_Count = 26
+```
