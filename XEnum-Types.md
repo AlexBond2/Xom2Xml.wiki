@@ -339,3 +339,239 @@ kControlled = 9
 kStrike = 10
 kMovement = 11
 ```
+### /xomSCHM/XContainer/WeaponFactoryContainer/ Type
+```
+kWT_Projectile = 0
+kWT_Cluster = 1
+```
+### /xomSCHM/XContainer/WeaponFactoryContainer/ Detonate
+```
+kWD_Impact = 0
+kWD_Fused = 1
+kWD_FirePress = 2
+kWD_AtRest = 3
+```
+### /xomSCHM/XContainer/WeaponFactoryContainer/ PayloadResourceId
+```
+kWP_8ball = 0
+kWP_Banana = 1
+kWP_Baseball = 2
+kWP_Bazookashell = 3
+kWP_Beans = 4
+kWP_Beechball = 5
+kWP_Bomb2 = 6
+kWP_Book = 7
+kWP_Boot = 8
+kWP_BowlingBall = 9
+kWP_Brick = 10
+kWP_Burger = 11
+kWP_C4 = 12
+kWP_Canary = 13
+kWP_Cheese = 14
+kWP_Chicken = 15
+kWP_Classic = 16
+kWP_Cluster = 17
+kWP_Dice = 18
+kWP_Doll = 19
+kWP_Donut = 20
+kWP_Dumbell = 21
+kWP_Easterhead = 22
+kWP_Eyeball = 23
+kWP_Fish = 24
+kWP_Foot = 25
+kWP_Globe = 26
+kWP_Grenade = 27
+kWP_Hamster = 28
+kWP_Hotdog = 29
+kWP_Kitten = 30
+kWP_Looroll = 31
+kWP_MagicBullet = 32
+kWP_Meat = 33
+kWP_Mingvase = 34
+kWP_Monkey = 35
+kWP_MorningStar = 36
+kWP_Nut = 37
+kWP_Parcel = 38
+kWP_Penguin = 39
+kWP_Pineapple = 40
+kWP_Poo = 41
+kWP_Present = 42
+kWP_Rabbit = 43
+kWP_RazorBall = 44
+kWP_Rubikcube = 45
+kWP_ShrunkenHead = 46
+kWP_Sickbucket = 47
+kWP_Skull = 48
+kWP_Snowglobe = 49
+kWP_Teeth = 50
+kWP_Tonweight = 51
+kWP_USfootball = 52
+kWP_DLC1Payload1 = 53
+kWP_DLC1Payload2 = 54
+kWP_DLC1Payload3 = 55
+kWP_DLC1Payload4 = 56
+kWP_DLC1Payload5 = 57
+kWP_Bullet = 58
+kWP_Bomb = 59
+kWP_Rocket = 60
+kWP_Lazer = 61
+kWP_LAST = 62
+```
+### /xomSCHM/XContainer/WeaponFactoryContainer/ ProjectileLaunchType
+```
+kWL_Bomber = 0
+kWL_Launched = 1
+kWL_Thrown = 2
+kWL_Dropped = 3
+kWL_LauchLAST = 4
+```
+### /xomSCHM/XContainer/LevelDetails/ LevelType
+```
+kCampagne = 0
+kRandom = 1
+kCustom = 2
+kTutorial = 3
+kChallenge = 4
+kMultiplayer = 5
+kAttract = 6
+kLast = 7
+```
+### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_MenuDescription/ BorderType
+### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_BriefingDesc/ Border_Type
+### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_TextBoxDesc, WXFE_HowToPlayTextBoxDesc/ Border_Normal, Border_Disabled, Border_Highlight, Border_Active
+### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_MenuButtonDesc/ Border_Normal, Border_Disabled, Border_Highlight
+```
+kMT_NoBorder = 0
+kMT_FrameBorder = 1
+kMT_BasicBorder = 2
+kMT_ArmouryBorder = 3
+kMT_BlueListBorder = 4
+kMT_OrangeListBorder = 5
+kMT_TextNormalBorder = 6
+kMT_TextDisabledBorder = 7
+kMT_TextEditBorder = 8
+kMT_TextHighlightBorder = 9
+kMT_TextActiveBorder = 10
+kMT_TextCharcoalBorder = 11
+kMT_ButtonSmallNormal = 12
+kMT_ButtonSmallDisabled = 13
+kMT_ButtonSmallHighlight = 14
+kMT_ButtonBigNormal = 15
+kMT_ButtonBigDisabled = 16
+kMT_ButtonBigHighlight = 17
+kMT_NavStartNormal = 18
+kMT_NavStartDisabled = 19
+kMT_NavStartHighlight = 20
+kMT_NavTickNormal = 21
+kMT_NavTickDisabled = 22
+kMT_NavTickHighlight = 23
+kMT_NavBackNormal = 24
+kMT_NavBackDisabled = 25
+kMT_NavBackHighlight = 26
+kMT_NavCrossNormal = 27
+kMT_NavCrossDisabled = 28
+kMT_NavCrossHighlight = 29
+kMT_NavArrowLeftNorm = 30
+kMT_NavArrowLeftHighlight = 31
+kMT_NavArrowLeftDisabled = 32
+kMT_NavArrowRightNorm = 33
+kMT_NavArrowRightHighlight = 34
+kMT_NavArrowRightDisabled = 35
+kMT_BubbleBorder = 36
+kMT_BubbleBorderNoPointer = 37
+kMT_PaperBorder = 38
+kMT_BorderNamePlate = 39
+kMT_ComPanelBorder = 40
+kMT_PaperNormalBorder = 41
+kMT_PaperShadowBorder = 42
+kMT_MemoryNormalBorder = 43
+kMT_MemoryHighlightBorder = 44
+kMT_MemoryHighlightDisabled = 45
+kMT_ComPanelBorderTrans = 46
+kMT_LAST = 47
+```
+### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_BriefingDesc/ Briefing_Colour_Front, Continue_Colour_Front
+### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_TextBoxDesc/ Colour_Front, Colour_Front_Edit, Colour_Front_Highlight, Colour_Front_Disabled
+### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_HowToPlayTextBoxDesc/ Colour_Front
+### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_MenuButtonDesc/ ColourFRONT_Normal, ColourFRONT_Highlight, ColourFRONT_Disabled
+```
+kGC_Invalid = 0
+kGC_Blank = 1
+kGC_Solid_White = 2
+kGC_Solid_Black = 3
+kGC_Solid_Team_Blue = 4
+kGC_Solid_Team_Red = 5
+kGC_Solid_Team_Green = 6
+kGC_Solid_Team_Yellow = 7
+kGC_Header_Orange = 8
+kGC_SubHeader_Blue = 9
+kGC_TextBox_Yellow = 10
+kGC_List_Lable_Blue = 11
+kGC_List_Data_Orange = 12
+kGC_Button_Yellow = 13
+kGC_Wormpot_Orange = 14
+kGC_Team_Red = 15
+kGC_Team_Blue = 16
+kGC_Team_Green = 17
+kGC_Team_Yellow = 18
+kGC_Disabled_Grey = 19
+kGC_Disabled_Grey_Light = 20
+kGC_PressFire_Turquoise = 21
+kGC_TextEdit_Turquoise = 22
+kGC_Book_Brown = 23
+kGC_PopUp_Red = 24
+kGC_PopUp_Blue = 25
+kGC_PopUp_Brown = 26
+kGC_PopUp_LightBrown = 27
+kGC_PopUp_Green = 28
+kGC_ScrollText = 29
+kGC_TextBox_Green = 30
+kGC_ERROR_RED = 31
+kGC_List_Lable_Cluster = 32
+kGC_ControllerUndefined = 33
+kGC_LAST_Dont_Use = 34
+```
+### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_BriefingDesc/ Briefing_Colour_Back, Continue_Colour_Back
+### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_TextBoxDesc/ Colour_Back_Highlight, Colour_Back_Disabled, Colour_Back_Edit, Colour_Back
+### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_HowToPlayTextBoxDesc/ Colour_Back
+### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_MenuButtonDesc/ ColourBACK_Normal, ColourBACK_Highlight, ColourBACK_Disabled
+```
+kBC_Invalid = 0
+kBC_Blank = 1
+kBC_Black = 2
+kBC_White = 3
+kBC_Dark = 4
+kBC_ScrollText = 5
+kBC_ControllerUndefined = 6
+kBC_LAST_Dont_Use = 7
+```
+### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_BriefingDesc/ Briefing_TextAnim, Continue_TextAnim
+### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_TextBoxDesc/ TextAnim
+```
+kTA_None = 0
+kTA_LargeWobble = 1
+kTA_SmallWobble = 2
+kTA_TitleRandom = 3
+kTA_MediumWobble = 4
+kTA_LAST_DontUse = 5
+```
+### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_BriefingDesc/ ControlPositionAdjustment
+```
+kPO_Top = 0
+kPO_Middle = 1
+kPO_Bottom = 2
+kPO_LAST_DontUse = 3
+```
+### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_TextBoxDesc, WXFE_HowToPlayTextBoxDesc/ Justification
+```
+kEdgeJustifyTopLeft = 0
+kEdgeJustifyTopCentre = 1
+kEdgeJustifyTopRight = 2
+kEdgeJustifyCentreLeft = 3
+kEdgeJustifyCentreCentre = 4
+kEdgeJustifyCentreRight = 5
+kEdgeJustifyBottomLeft = 6
+kEdgeJustifyBottomCentre = 7
+kEdgeJustifyBottomRight = 8
+```
+
