@@ -439,7 +439,7 @@ kLast = 7
 ### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_MenuDescription/ BorderType
 ### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_BriefingDesc/ Border_Type
 ### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_TextBoxDesc, WXFE_HowToPlayTextBoxDesc/ Border_Normal, Border_Disabled, Border_Highlight, Border_Active
-### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_MenuButtonDesc/ Border_Normal, Border_Disabled, Border_Highlight
+### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/WXFE_MenuButtonDesc, WXFE_FlagObjectDesc, WXFE_ListControlDesc, WXFE_LandscapeBoxDesc, WXFE_GalleryThumbDesc/ Border_Normal, Border_Disabled, Border_Highlight
 ```
 kMT_NoBorder = 0
 kMT_FrameBorder = 1
@@ -574,4 +574,4 @@ kEdgeJustifyBottomLeft = 6
 kEdgeJustifyBottomCentre = 7
 kEdgeJustifyBottomRight = 8
 ```
-
+### /xomSCHM/XContainer/WXFE_BaseItemDesc/WXFE_BaseGfxItemDesc/WXFE_BaseInputItemDesc/ Anim_Activated
