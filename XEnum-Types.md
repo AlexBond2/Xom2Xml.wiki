@@ -118,6 +118,7 @@ kPaletteFormat_NgcRGB5A3 = 4
 kPaletteFormat_Count = 5
 ```
 ### /xomSCHM/XContainer/XTextureStage/XTextureMap/XOglTextureMap/ Blend
+### /xomSCHM/XContainer/XShader/XEnvironmentMapShader/ BlendType
 ```
 kOglBlendReplace = 0
 kOglBlendModulate = 1
@@ -762,4 +763,31 @@ kURT_NumTypes = 12
 kUS_Hidden = 0
 kUS_Purchasable = 1
 kUS_Unlocked = 2
+```
+### /xomSCHM/XContainer/WXTemplate/LandCost
+```
+kLT_SmallFlatLand = 0
+kLT_SmallMedLand = 1
+kLT_SmallTallLand = 2
+kLT_MedFlatLand = 3
+kLT_MedMedLand = 4
+kLT_MedTallLand = 5
+kLT_BigFlatLand = 6
+kLT_BigMedLand = 7
+kLT_BigTallLand = 8
+kLT_SmallBeach = 9
+kLT_MedBeach = 10
+kLT_BigBeach = 11
+kLT_SmallGap = 12
+kLT_MedGap = 13
+kLT_LongGap = 14
+kLT_SmallPillarGap = 15
+kLT_MedPillarGap = 16
+kLT_TallPillarGap = 17
+kLT_SmallBridge = 18
+kLT_MedBridge = 19
+kLT_LongBridge = 20
+kLT_SmallObject = 21
+kLT_LargeObject = 22
+kLT_NumTypes = 23
 ```
